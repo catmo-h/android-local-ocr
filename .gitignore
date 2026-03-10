@@ -1,0 +1,40 @@
+# Android / Gradle
+.gradle/
+build/
+**/build/
+.kotlin/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Local machine config
+local.properties
+
+# APK / AAB outputs
+*.apk
+*.aab
+
+# Native / CMake
+.externalNativeBuild/
+.cxx/
+
+# Captures
+captures/
+
+# Signing and secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+apikey.properties
+token.properties
+api-keys.properties
+secrets.properties
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 相机照片存储路径 -->
+    <cache-path
+        name="camera"
+        path="camera/" />
+    <!-- 其他临时图片存储路径 -->
+    <cache-path
+        name="images"
+        path="images/" />
+    <!-- 应用内部存储路径 -->
+    <files-path
+        name="files"
+        path="." />
+</paths>

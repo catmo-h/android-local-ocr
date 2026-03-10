@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- 只备份必要的偏好设置，排除所有其他内容 -->
+        <include domain="sharedpref" path="ocr_permission_prefs.xml" />
+
+        <!-- 明确排除不应该备份的内容 -->
+        <exclude domain="sharedpref" path="." />
+        <exclude domain="file" path="." />
+        <exclude domain="database" path="." />
+        <exclude domain="root" path="." />
+    </cloud-backup>
+
+    <device-transfer>
+        <!-- 只备份必要的偏好设置，排除所有其他内容 -->
+        <include domain="sharedpref" path="ocr_permission_prefs.xml" />
+
+        <!-- 明确排除不应该备份的内容 -->
+        <exclude domain="sharedpref" path="." />
+        <exclude domain="file" path="." />
+        <exclude domain="database" path="." />
+        <exclude domain="root" path="." />
+    </device-transfer>
+</data-extraction-rules>

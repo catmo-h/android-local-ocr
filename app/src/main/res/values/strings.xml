@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ocr</string>
+    <string name="media_projection_notification_channel">屏幕取词</string>
+    <string name="media_projection_notification_title">正在准备屏幕取词</string>
+    <string name="media_projection_notification_text">截屏时需要保持前台服务处于活动状态</string>
+    <string name="ocr_result_notification_channel">OCR 识别结果</string>
+    <string name="ocr_result_notification_title">识别完成</string>
+    <string name="ocr_result_notification_action_copy">复制</string>
+    <string name="ocr_result_notification_action_view">查看详情</string>
+</resources>
